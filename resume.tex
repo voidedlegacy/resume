@@ -1,0 +1,186 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+\usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Jack Boecker} \\ \vspace{1pt}
+    \small 763-318-9837 $|$ \href{mailto:x@x.com}{\underline{jack.boecker@ndsu.edu}} $|$ 
+    \href{https://linkedin.com/in/...}{\underline{linkedin.com/in/jack-boecker-b95a023a9}} $|$
+    \href{https://github.com/...}{\underline{github.com/voidedlegacy}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {North Dakota State University}{Fargo, ND}
+      {Bachelor of Science in Electrical Engineering, Minor in Physics}{Aug. 2025 -- Present}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Concrete Laborer}{May 2026 -- Present}
+      {Ebert Companies}{Corcoran, MN}
+      \resumeItemListStart
+        \resumeItem{Prepared construction sites by assembling wodden and metal frames, laying rebar, and grading soil to establish precise boundaries for concrete pours}
+        \resumeItem{Poured, spread, and level wet concrete using screeds, shovels, rakes, and vibrators to eliminate air pockets and ensure a smooth finish}
+        \resumeItem{Operated heavy equipment, including skid steers, saws, and drills to cut, shape, and finish concrete surfaces according to project specifications}
+      \resumeItemListEnd
+
+      \resumeSubheading
+      {Student Supervisor}{Aug 2025 -- Present}
+      {NDSU Dining Services}{Fargo, ND}
+      \resumeItemListStart
+        \resumeItem{Supervised student employees during daily operations, providing hands-on guidance regarding food safety, portion control, and customer service standards}
+        \resumeItem{Executed comprehensive closing procedures for assigned food stations, ensuring thorough equipment sanitation, secure food storage, and proper waste disposal}
+        \resumeItem{Collarborated with dining hall management and peers to troubleshoot minor operational issues and streamline shift workflow}
+      \resumeItemListEnd
+
+      \resumeSubheading
+      {Painter}{June 2025 -- Aug 2025}
+      {T.M. Painting}{Delano, MN}
+      \resumeItemListStart
+        \resumeItem{Prepared interior and exterior surfaces by patching drywall, sanding, caulking, and applying primer to ensure a flawless and durable finish}
+        \resumeItem{Applied paint, stain, and varnish using bruches and rollers, demonstrating precision in "cutting in" edges and blending coats}
+        \resumeItem{Maintained a clean, organized work environment and safely operated equipment such as ladders to complete projects efficiently}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C, C++, Rust, Nix} \\
+     \textbf{Operating Systems}{: Linux(Gentoo, NixOS), BSD(OpenBSD, FreeBsD), MacOS X, Windows} \\
+     \textbf{Developer Tools}{: Git, Docker, Neovim, VSCode, FreeCAD} \\
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
