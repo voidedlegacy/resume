@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  1 AUG 2026 08:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  2 AUG 2026 13:06
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -359,18 +359,18 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `resume.out' has not changed.
-(rerunfilecheck)             Checksum: 8178769A591DAE54593BE5DC5893BD68;390.
+(rerunfilecheck)             Checksum: D72F369738C4E6DD8CC37B9614ACB870;466.
  ) 
 Here is how much of TeX's memory you used:
  12450 strings out of 467525
  212695 string characters out of 5418982
- 630567 words of memory out of 5000000
+ 634567 words of memory out of 5000000
  41205 multiletter control sequences out of 15000+600000
  642047 words of font info for 68 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,11n,79p,282b,899s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/google/noto/NotoSans-Bold.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/google/noto/NotoSans-Italic.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/google/noto/NotoSans-Regular.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb>
-Output written on resume.pdf (1 page, 89859 bytes).
+Output written on resume.pdf (1 page, 90641 bytes).
 PDF statistics:
  66 PDF objects out of 1000 (max. 8388607)
  50 compressed objects within 1 object stream
